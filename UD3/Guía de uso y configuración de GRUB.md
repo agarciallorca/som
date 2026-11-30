@@ -85,12 +85,9 @@ GRUB_COLOR_HIGHLIGHT="black/light-green"
 
 Con imagen de fondo, el color de fondo `black` se comporta como transparente. Se elige una combinación en la que el texto se lea bien.
 
-**Entrega.** El contenido final de `/etc/default/grub`, una captura del menú y una explicación breve de lo que ocurrió con cada valor de `GRUB_DEFAULT` y de `GRUB_TIMEOUT`.
+**Parte 5. Investigación:**
 
-**Ampliaciones opcionales:**
-
-- Arrancar otro sistema solo en el siguiente reinicio con `sudo grub-reboot "Nombre de la entrada"` (requiere `GRUB_DEFAULT=saved`).
 - Añadir en `/etc/grub.d/40_custom` entradas para apagar (`halt`) y reiniciar (`reboot`) el equipo.
 - Instalar un tema gráfico completo con `GRUB_THEME` y modificar su fichero `theme.txt`.
-- Proteger la edición de entradas con contraseña (`grub-mkpasswd-pbkdf2` y `set superusers` en `40_custom`).
-- Reto por parejas: cada alumno estropea la configuración del compañero, que debe repararla con la consola de GRUB y la tecla `e`.
+
+**Entrega.** El contenido final de `/etc/default/grub`, una captura del menú y una explicación breve de lo que ocurrió con cada valor de `GRUB_DEFAULT` y de `GRUB_TIMEOUT`.
