@@ -1,18 +1,18 @@
 # La terminal en Windows: CMD y PowerShell
 
 ## Índice
-1. [Primeros pasos](##primeros-pasos)
-2. [Rutas absolutas y relativas](#rutas-absolutas-y-relativas)
-3. [Comodines](#comodines)
-4. [Gestión de archivos y directorios](#gestión-de-archivos-y-directorios)
-5. [Obtener y mostrar contenido](#obtener-y-mostrar-contenido)
-6. [Redirecciones](#redirecciones)
-7. [Tuberías (pipelines)](#tuberías-(pipelines))
-8. [Permisos y atributos](#permisos-y-atributos)
-9. [Usuarios y grupos locales](#usuarios-y-grupos-locales)
-10. [Procesos](#procesos)
-11. [Comandos de red básicos](#comandos-de-red-básicos)
-12. [Ejercicios finales](#ejercicios-finales)
+1. [Primeros pasos](#1-primeros-pasos)
+2. [Rutas absolutas y relativas](#2-rutas-absolutas-y-relativas)
+3. [Comodines](#3-comodines)
+4. [Gestión de archivos y directorios](#4-gestión-de-archivos-y-directorios)
+5. [Obtener y mostrar contenido](#5-obtener-y-mostrar-contenido)
+6. [Redirecciones](#6-redirecciones)
+7. [Tuberías (pipelines)](#7-tuberías-(pipelines))
+8. [Permisos y atributos](#8-permisos-y-atributos)
+9. [Usuarios y grupos locales](#9-usuarios-y-grupos-locales)
+10. [Procesos](#10-procesos)
+11. [Comandos de red básicos](#11-comandos-de-red-básicos)
+12. [Ejercicios finales](#12-ejercicios-finales)
 
 ## 1. Primeros pasos
 
