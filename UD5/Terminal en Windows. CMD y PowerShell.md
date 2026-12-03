@@ -1,5 +1,19 @@
 # La terminal en Windows: CMD y PowerShell
 
+## Índice
+1. [Primeros pasos] (##primeros-pasos)
+2. Rutas absolutas y relativas
+3. Comodines
+4. Gestión de archivos y directorios
+5. Obtener y mostrar contenido
+6. Redirecciones
+7. Tuberías (pipelines)
+8. Permisos y atributos
+9. Usuarios y grupos locales
+10. Procesos
+11. Comandos de red básicos
+12. Ejercicios finales
+
 ## 1. Primeros pasos
 
 Windows tiene dos intérpretes de comandos:
