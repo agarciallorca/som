@@ -7,7 +7,7 @@
 4. [Gestión de archivos y directorios](#4-gestión-de-archivos-y-directorios)
 5. [Obtener y mostrar contenido](#5-obtener-y-mostrar-contenido)
 6. [Redirecciones](#6-redirecciones)
-7. [Tuberías (pipelines)](#7-tuberías-(pipelines))
+7. [Tuberías (pipelines)](#7-tuberías-pipelines)
 8. [Permisos y atributos](#8-permisos-y-atributos)
 9. [Usuarios y grupos locales](#9-usuarios-y-grupos-locales)
 10. [Procesos](#10-procesos)
