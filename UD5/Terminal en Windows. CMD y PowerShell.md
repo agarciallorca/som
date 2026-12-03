@@ -1,7 +1,5 @@
 # La terminal en Windows: CMD y PowerShell
 
-Sistemas Operativos Monopuesto · 1º SMR
-
 ## 1. Primeros pasos
 
 Windows tiene dos intérpretes de comandos:
@@ -299,7 +297,7 @@ Test-Path C:\Clase\Apuntes -PathType Container
 Test-Path C:\Clase\*.txt
 ```
 
-### Crear
+### Crear carpetas y archivos
 
 #### `mkdir` (CMD)
 
