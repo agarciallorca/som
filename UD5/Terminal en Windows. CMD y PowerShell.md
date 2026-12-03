@@ -1,7 +1,7 @@
 # La terminal en Windows: CMD y PowerShell
 
 ## Índice
-1. [Primeros pasos] (##primeros-pasos)
+1. [Primeros pasos] (#primeros-pasos)
 2. Rutas absolutas y relativas
 3. Comodines
 4. Gestión de archivos y directorios
