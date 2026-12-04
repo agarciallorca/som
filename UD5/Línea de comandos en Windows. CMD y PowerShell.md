@@ -1,4 +1,4 @@
-# Terminal en Windows: CMD y PowerShell
+# Línea de comandos en Windows: CMD y PowerShell
 
 ## Índice
 1. [Primeros pasos](#1-primeros-pasos)
