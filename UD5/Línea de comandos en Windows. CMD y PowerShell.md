@@ -1488,130 +1488,6 @@ Test-Connection www.google.com -Count 2
 Test-Connection 192.168.1.1 -Quiet
 ```
 
-#### `tracert` (CMD y PowerShell)
-
-Muestra por qué equipos (saltos) pasan los paquetes hasta llegar al destino. Es útil para ver dónde se corta una conexión.
-
-**Sintaxis:** `tracert [opciones] destino`
-
-**Opciones más usadas:**
-
-- `-d`: no resuelve los nombres de los equipos intermedios, y así va más rápido.
-- `-h n`: número máximo de saltos.
-
-**CMD y PowerShell**
-
-```cmd
-tracert www.google.com
-tracert -d www.google.com
-```
-
-#### `Test-NetConnection` (PowerShell)
-
-Comprueba la conectividad con un destino y, además, permite probar si un puerto concreto está abierto. Su alias es `tnc`.
-
-**Sintaxis:** `Test-NetConnection [-ComputerName] destino [opciones]`
-
-**Opciones más usadas:**
-
-- `-Port n`: comprueba si el puerto TCP indicado acepta conexiones.
-- `-TraceRoute`: muestra la ruta hasta el destino, como `tracert`.
-
-**PowerShell**
-
-```powershell
-Test-NetConnection www.google.com
-Test-NetConnection www.google.com -Port 443
-Test-NetConnection www.google.com -TraceRoute
-```
-
-### Resolución de nombres (DNS)
-
-El **DNS** traduce nombres como `www.google.com` en direcciones IP. Estos comandos permiten consultarlo.
-
-#### `nslookup` (CMD y PowerShell)
-
-Consulta a un servidor DNS la dirección IP asociada a un nombre.
-
-**Sintaxis:** `nslookup nombre [servidorDNS]`
-
-**Opciones más usadas:**
-
-- `servidorDNS`: pregunta a ese servidor en lugar de al configurado en el equipo.
-- `-type=tipo`: pide un tipo de registro concreto, como `A`, `MX` (correo) o `NS`.
-
-**CMD y PowerShell**
-
-```cmd
-nslookup www.google.com
-nslookup www.google.com 8.8.8.8
-nslookup -type=MX gmail.com
-```
-
-#### `Resolve-DnsName` (PowerShell)
-
-Consulta el DNS y devuelve el resultado como objetos.
-
-**Sintaxis:** `Resolve-DnsName nombre [opciones]`
-
-**Opciones más usadas:**
-
-- `-Server dirección`: pregunta a ese servidor DNS.
-- `-Type tipo`: tipo de registro, como `A`, `MX` o `NS`.
-
-**PowerShell**
-
-```powershell
-Resolve-DnsName www.google.com
-Resolve-DnsName www.google.com -Server 8.8.8.8
-Resolve-DnsName gmail.com -Type MX
-```
-
-### Conexiones y puertos
-
-#### `netstat` (CMD y PowerShell)
-
-Muestra las conexiones de red activas y los puertos en los que el equipo está escuchando.
-
-**Sintaxis:** `netstat [opciones]`
-
-**Opciones más usadas:**
-
-- `-a`: muestra todas las conexiones y los puertos en escucha.
-- `-n`: muestra direcciones y puertos en números, sin resolver nombres.
-- `-o`: añade el PID del proceso que usa cada conexión.
-- `-b`: añade el nombre del programa de cada conexión (requiere administrador).
-
-**CMD y PowerShell**
-
-```cmd
-netstat
-netstat -an
-netstat -ano
-```
-
-En la columna de estado verás, por ejemplo, `LISTENING` (esperando conexiones) o `ESTABLISHED` (conexión activa). Con el PID de `-o` puedes averiguar qué programa es: `tasklist /FI "PID eq 1234"` en CMD o `Get-Process -Id 1234` en PowerShell.
-
-#### `Get-NetTCPConnection` (PowerShell)
-
-Lista las conexiones TCP como objetos, con su estado y el PID del proceso (`OwningProcess`).
-
-**Sintaxis:** `Get-NetTCPConnection [opciones]`
-
-**Opciones más usadas:**
-
-- `-State estado`: filtra por estado, por ejemplo `Listen` o `Established`.
-- `-LocalPort n`: filtra por el puerto local.
-- `-RemotePort n`: filtra por el puerto remoto.
-
-**PowerShell**
-
-```powershell
-Get-NetTCPConnection
-Get-NetTCPConnection -State Listen
-Get-NetTCPConnection -LocalPort 80
-```
-
 ### Resumen
 
 | Tarea | CMD | PowerShell |
@@ -1619,18 +1495,11 @@ Get-NetTCPConnection -LocalPort 80
 | Nombre del equipo | `hostname` | `hostname` |
 | Configuración IP | `ipconfig /all` | `Get-NetIPConfiguration` |
 | Probar conectividad | `ping` | `Test-Connection` |
-| Ruta hasta un destino | `tracert` | `Test-NetConnection -TraceRoute` |
-| Consultar el DNS | `nslookup` | `Resolve-DnsName` |
-| Conexiones y puertos | `netstat -ano` | `Get-NetTCPConnection` |
 
 ### Ejercicios
 
-1. Averigua la dirección IPv4, la máscara, la puerta de enlace y los servidores DNS de tu equipo, con `ipconfig /all` y con `Get-NetIPConfiguration`.
+1. Averigua la dirección IPv4, la máscara, la puerta de enlace y los servidores DNS de tu equipo.
 2. Haz `ping` a tu puerta de enlace, a `8.8.8.8` y a `www.google.com`. Si fallara solo el último, ¿qué problema sospecharías y por qué?
-3. Ejecuta `tracert -d www.google.com`. ¿Cuántos saltos hay hasta el destino?
-4. Consulta con `nslookup` la dirección IP de `www.google.com` y, con `Resolve-DnsName`, los registros de correo (MX) de `gmail.com`.
-5. Con `netstat -ano`, localiza una conexión `ESTABLISHED` y averigua qué programa es a partir de su PID.
-6. Comprueba con `Test-NetConnection` si el puerto 443 de `www.google.com` está accesible.
 
 ## 12. Ejercicios finales
 
@@ -1673,7 +1542,6 @@ Une red, procesos y tuberías.
 1. Lista con `Get-NetTCPConnection` las conexiones en estado `Listen`, mostrando solo el puerto local y el PID (`OwningProcess`), ordenadas por puerto.
 2. Elige un PID de la lista y averigua el nombre del programa con `Get-Process -Id`.
 3. En CMD, consigue lo mismo combinando `netstat -ano` y `findstr LISTENING`, y después `tasklist` filtrando por ese PID.
-4. ¿Qué diferencia hay entre los dos métodos en lo que viaja por la tubería: texto u objetos? ¿Cuál te ha resultado más cómodo y por qué?
 
 ### Ejercicio 5. Limpieza de archivos temporales
 
