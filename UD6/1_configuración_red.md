@@ -1,5 +1,5 @@
 ## Objetivo de la actividad
-Configurar la máquina Debian 12 con dos perfiles de red conmutables (uno estático para **"OFICINA"** y otro dinámico para **"MOVIL"**) utilizando tanto la terminal (`nmcli`) como la interfaz gráfica.
+Configurar la máquina Debian con dos perfiles de red conmutables (uno estático para **"OFICINA"** y otro dinámico para **"MOVIL"**) utilizando tanto la terminal (`nmcli`) como la interfaz gráfica.
 
 ---
 
