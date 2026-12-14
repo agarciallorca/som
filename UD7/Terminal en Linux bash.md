@@ -1,4 +1,4 @@
-# La terminal en Linux: bash
+# Terminal en Linux: bash
 
 ## Índice
 1. [Primeros pasos](#1-primeros-pasos)
