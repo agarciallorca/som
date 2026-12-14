@@ -1,6 +1,4 @@
-# Configuración básica de Debian
-
-*Sistemas Operativos Monopuesto · 1º SMR · Debian 13 (trixie)*
+# Configuración básica de Linx
 
 ## Introducción
 
