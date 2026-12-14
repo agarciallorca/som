@@ -1,5 +1,17 @@
 # Configuración básica de Linx
 
+## Índice
+1. [Introdución](#1-introducción)
+2. [El usuario root y sudo](#2-el-usuario-root-y-sudo)
+3. [Nombre del equipo](#3-nombre-del-equipo)
+4. [Configuración de red](#4-configuración-de-red)
+5. [Repositorios de software](#5-repositorios-de-software)
+6. [Actualización del sistema](#6-actualización-del-sistema)
+7. [Instalación de software](#7-instalación-de-software)
+8. [Entornos de escritorio](#8-entornos-de-escritorio)
+9. [Otros ajustes básicos](#9-otros-ajustes-básicos)
+10. [Resumen](#10-procesos)
+    
 ## 1. Introducción
 
 Instalar un sistema operativo es solo el primer paso. Cuando el instalador termina y el equipo arranca por primera vez, el sistema funciona, pero casi nunca está listo para trabajar: hay que comprobar que la red está bien configurada, darle al equipo un nombre que lo identifique, asegurarse de que los repositorios de software son los correctos, aplicar las actualizaciones pendientes e instalar los programas que vamos a necesitar. A este conjunto de tareas se le suele llamar **configuración post-instalación**.
@@ -168,7 +180,7 @@ sudo nmcli connection up "Conexión cableada 1"
 
 Con NetworkManager no se debe editar `/etc/resolv.conf` a mano, porque es el propio servicio quien lo genera a partir de los DNS de la conexión activa y sobrescribiría nuestros cambios.
 
-## 5. Los repositorios de software
+## 5. Repositorios de software
 
 En Debian, como en la mayoría de distribuciones GNU/Linux, el software no se descarga de páginas web sueltas, sino de **repositorios**: servidores que contienen miles de programas empaquetados, revisados y probados para funcionar juntos en esa versión concreta de la distribución. Cada programa se distribuye en un **paquete** (archivo `.deb`) que incluye los archivos del programa e información sobre de qué otros paquetes depende. La herramienta que descarga, instala y actualiza paquetes desde los repositorios es **APT**.
 
@@ -280,7 +292,7 @@ sudo apt autoremove
 
 Por último, APT guarda una copia de cada paquete descargado en `/var/cache/apt/archives`. Con el tiempo esta carpeta puede ocupar bastante espacio, y podemos vaciarla con `sudo apt clean`. No afecta a los programas instalados; simplemente, si hay que reinstalar algo, se volverá a descargar.
 
-## 8. Otros entornos de escritorio
+## 8. Entornos de escritorio
 
 En Windows, el aspecto del sistema (la barra de tareas, el menú de inicio, las ventanas) forma parte inseparable del sistema operativo. En GNU/Linux no ocurre así: el **entorno de escritorio** es un conjunto de programas como cualquier otro, que se instala sobre el sistema y que se puede cambiar sin tocar nada de lo demás. Por eso en una misma instalación de Debian pueden convivir varios escritorios, y cada usuario elige cuál usar al iniciar sesión.
 
