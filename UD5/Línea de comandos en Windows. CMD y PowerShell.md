@@ -2,7 +2,7 @@
 
 ## Índice
 1. [Primeros pasos](#1-primeros-pasos)
-2. [Rutas absolutas y relativas](#2-rutas-absolutas-y-relativas)
+2. [Rutas absolutas y relativas (repaso)](#2-rutas-absolutas-y-relativas-repaso)
 3. [Comodines](#3-comodines)
 4. [Gestión de archivos y directorios](#4-gestión-de-archivos-y-directorios)
 5. [Obtener y mostrar contenido](#5-obtener-y-mostrar-contenido)
