@@ -9,11 +9,11 @@
 6. [Redirecciones](#6-redirecciones)
 7. [Tuberías (pipelines)](#7-tuberías-pipelines)
 8. [Filtros de texto](#8-filtros-de-texto-wc-sort-cut-y-tr)
-9. [Permisos y atributos](#8-permisos-y-atributos)
-10. [Usuarios y grupos locales](#9-usuarios-y-grupos-locales)
-11. [Procesos](#10-procesos)
-12. [Comandos de red básicos](#11-comandos-de-red-básicos)
-13. [Ejercicios finales](#12-ejercicios-finales)
+9. [Permisos y atributos](#9-permisos-y-atributos)
+10. [Usuarios y grupos locales](#10-usuarios-y-grupos-locales)
+11. [Procesos](#11-procesos)
+12. [Comandos de red básicos](#12-comandos-de-red-básicos)
+13. [Ejercicios finales](#13-ejercicios-finales)
 
 Este material te introduce en el uso de la terminal de Linux. Los ejemplos están pensados para Debian y Ubuntu. Cada comando tiene su ficha, con su descripción, su sintaxis y sus opciones más usadas, y cada apartado termina con ejercicios.
 
