@@ -8,7 +8,7 @@
 5. [Obtener y mostrar contenido](#5-obtener-y-mostrar-contenido)
 6. [Redirecciones](#6-redirecciones)
 7. [Tuberías (pipelines)](#7-tuberías-pipelines)
-8. [Filtros de texto](#8-filtros-de-texto)
+8. [Filtros de texto](#8-filtros-de-texto-wc-sort-cut-y-tr)
 9. [Permisos y atributos](#8-permisos-y-atributos)
 10. [Usuarios y grupos locales](#9-usuarios-y-grupos-locales)
 11. [Procesos](#10-procesos)
