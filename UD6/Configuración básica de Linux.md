@@ -1,4 +1,4 @@
-# Configuración básica de Linx
+# Configuración básica de Linux
 
 ## Índice
 1. [Introdución](#1-introducción)
